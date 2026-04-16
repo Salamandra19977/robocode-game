@@ -1,0 +1,86 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #000;
+    font-family: "Bitcount Grid Double", cursive;
+}
+
+header {
+    height: 10vh;
+    text-align: center;
+    color: rgb(241, 241, 97);
+    margin-top: 3rem;
+    letter-spacing: 5px;
+}
+
+main {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#start {
+    text-decoration: none;
+    color: rgb(241, 241, 97);
+    font-size: 4rem;
+    transition: all ease-in-out .5s;
+    animation: rainbow 4s infinite ease-in-out;
+}
+
+#start:hover {
+    text-shadow: 2px 3px 0px #ffffff;
+    font-size: 6rem;
+}
+
+@keyframes rainbow {
+    100%, 0% {
+        color: rgb(241, 241, 97);
+        
+    }
+
+    8% {
+        color: rgb(237, 60, 11);
+    }
+
+    16% {
+        color: rgb(235, 12, 168);
+    }
+
+    25% {
+        color:rgb(23, 180, 219);
+    }
+
+    33% {
+        color:rgb(32, 198, 27);
+    }
+
+    41% {
+        color:rgb(23, 180, 219);
+    }
+
+    50% {
+        color:rgb(167, 242, 16);
+    }
+
+    58% {
+        color:rgb(233, 84, 184);
+    }
+
+    66% {
+        color:rgb(23, 180, 219);
+    }
+
+    75% {
+        color:rgb(167, 242, 16);
+    }
+
+    83% {
+        color:rgb(221, 253, 15);
+    }
+
+    91% {
+        color:rgb(34, 38, 239);
+    }
+
+}
